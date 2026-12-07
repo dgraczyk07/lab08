@@ -3,7 +3,7 @@
 using namespace std;
 
 
-/*struct trojkat {         //do zad.3 z trojkatami
+/*struct trojkat {         //do zad.3. z trojkatami
     int a;
     int b;
     int c;
@@ -11,20 +11,26 @@ using namespace std;
 };
 void przepisz(trojkat t1, trojkat* t2); */
 
-/*struct Ksiazka {         //do zad.4 z ksiazkami
+/*struct Ksiazka {         //do zad.4. z ksiazkami
     string tytul;
     string autor;
     int rok;
     int strony;
 }; */
 
-struct Produkt {         //do zad.5 z produktami
+/*struct Produkt {         //do zad.5. z produktami
     string nazwa;
     double cena;
     int ilosc;
 };
+*/
 
-
+/*struct Student {          //do zad.6.
+    string imie;
+    string nazwisko;
+    double ocena;
+};
+*/
 
 int main()
 {
@@ -76,43 +82,83 @@ int main()
                 << "liczba stron: " << k_2.strony << endl;
             */
 
-    //zad.5.
+    /*zad.5.
     int const tab_size = 5;
     Produkt produkty[5];
 
     for (int i = 0; i < 5; i++) {
-        cout << "Podaj nazwe pierwszego produktu: " << endl;
+        cout << "Podaj nazwe "<< i+1 << " produktu: " << endl;
         cin >> produkty[i].nazwa;
         cout << "Podaj cene: " << endl;
         cin >> produkty[i].cena;
         cout << "Podaj ilosc sztuk w magazynie: " << endl;
         cin >> produkty[i].ilosc;
+        cout << endl;
 
     }
-        
 
-        struct Produkt p_1;
-            p_1.nazwa;
-            p_1.cena;
-            p_1.ilosc;
+            double laczna_wartosc = 0;
 
-        struct Produkt p_2;
-            p_2.nazwa;
-            p_2.cena;
-            p_2.ilosc;
+        cout << "Nazwa\t\tCena\t\tIlosc" << endl;
+        cout << "----------------------------------------" << endl;
 
-            
+        for (int i = 0; i < 5; i++) {
+            cout << produkty[i].nazwa << "\t\t"
+                << produkty[i].cena << "\t\t"
+                << produkty[i].ilosc << endl;
+
+            laczna_wartosc += produkty[i].cena * produkty[i].ilosc;
+        }
+
+        cout << "----------------------------------------" << endl;
+        cout << "Laczna wartosc wszystkich produktow w magazynie: " << laczna_wartosc << endl;
+
+        return 0;
+        */  
 
 
+    /*zad.6.
+        int const tab_size = 5;
+        Student studenci[5];
 
-            cout << "Nazwa: " << p_1.nazwa << endl << "Cena: " << p_1.cena << endl << "Liczba sztuk w magazynie: " << p_1.ilosc << endl;
-            cout << endl << "Nazwa: " << p_2.nazwa << endl << "Cena: " << p_2.cena << endl << "Liczba sztuk w magazynie: " << p_2.ilosc << endl;
-            
+        for (int i = 0; i < 5; i++) {
+            cout << "Podaj imie " << i + 1 << " studenta:" << endl;
+            cin >> studenci[i].imie;
+            cout << "Podaj nazwisko " << i + 1 << " studenta: " << endl;
+            cin >> studenci[i].nazwisko;
+            cout << "Podaj ocene koncowa " << i + 1 << " studenta:" << endl;
+            cin >> studenci[i].ocena;
+            cout << endl;
+        }
 
 
-    //zad.6.
-        
+        double suma = 0;
+        for (int i = 0; i < 5; i++) {
+            suma += studenci[i].ocena;
+        }
+        double srednia = suma/5;
+        cout << "Srednia ocen w grupie wynosi: " << srednia << endl;
 
+        int indeks_max = 0;
+        for (int i = 1; i < 5; i++) {
+            if (studenci[i].ocena > studenci[indeks_max].ocena){
+                indeks_max = i;
+            }
+        }
+
+        cout << "Student z najwyzsza ocena: " << studenci[indeks_max].imie << " " << studenci[indeks_max].nazwisko
+             << " (" << studenci[indeks_max].ocena << ")" << endl;
+
+        cout << "Studenci z ocena wyzsza od sredniej:" << endl;
+        for (int i = 0; i < 5; i++) {
+            if (studenci[i].ocena > srednia) {
+                cout << studenci[i].imie << " " << studenci[i].nazwisko << endl;
+            }
+        }
+        */
+
+
+    //zad.7.
 
 
 
