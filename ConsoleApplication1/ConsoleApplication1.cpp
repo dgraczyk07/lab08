@@ -32,6 +32,65 @@ void przepisz(trojkat t1, trojkat* t2); */
 };
 */
 
+/*struct DataUrodzenia {    //do zad.7
+    int dzien;
+    string miesiac;
+    int rok;
+};
+
+struct Osoba {             //do zad.7.
+    string imie;
+    string nazwisko;
+    DataUrodzenia data;
+};*/
+
+/*struct Punkt {                   // do zad.8
+    int x;
+    int y;
+};
+
+Punkt utworzPunkt(int x, int y) {
+    Punkt p;   //obiekt Punkt
+    p.x = x;
+    p.y = y;
+    return p;
+}
+void Zadanie8() {
+    int x1, y1, x2, y2;
+
+    cout << "Podaj wspolrzedne pierwszego punktu: " << endl;
+    cin >> x1 >> y1;
+
+    cout << "Podaj wspolrzedne drugiego punktu: " << endl;
+    cin >> x2 >> y2;
+
+    Punkt p1 = utworzPunkt(x1, y1);
+    Punkt p2 = utworzPunkt(x2, y2);
+
+    cout << "Pierwszy punkt: (" << p1.x << ", " << p1.y << ")" << endl;
+    cout << "Drugi punkt: (" << p2.x << ", " << p2.y << ")" << endl;
+    
+}*/
+
+/*struct Pracownik {                           //do zad.9.
+    string imie;
+    string nazwisko;
+    double wynagrodzenie;
+};
+
+void podwyzka(Pracownik* osoba, double procent) {
+    osoba->wynagrodzenie = osoba->wynagrodzenie + (osoba->wynagrodzenie * (procent / 100.0));
+}*/
+
+struct Samochod {
+    string marka;
+    string model;
+    int rok;
+    double przebieg;
+}
+
+
+
 int main()
 {
     /*zad.1.
@@ -158,10 +217,48 @@ int main()
         */
 
 
-    //zad.7.
+    /*zad.7.
+        Osoba osoba;
+        cout << "Podaj imie: " << endl;
+        cin >> osoba.imie;
+        cout << "Podaj nazwisko: " << endl;
+        cin >> osoba.nazwisko;
+        cout << "Podaj dzien urodzenia: " << endl;
+        cin >> osoba.data.dzien;
+        cout << "Podaj miesiac urodzenia: " << endl;
+        cin >> osoba.data.miesiac;
+        cout << "Podaj rok urodzenia: " << endl;\
+        cin >> osoba.data.rok;
+        cout << endl;
+
+        cout << "Imie i nazwisko: " << osoba.imie << " " << osoba.nazwisko << endl;
+        cout << "Data urodzenia: " << osoba.data.dzien << " " << osoba.data.miesiac << " " << osoba.data.rok << endl;
+        return 0;
+        */
 
 
+    /*zad.8.
+        Zadanie8(); //przed mainem
+        */
 
+    /*zad.9.
+        Pracownik pracownik;
+        pracownik.imie = "Jan";
+        pracownik.nazwisko = "Kowalski";
+        pracownik.wynagrodzenie = 3500.0;
+
+        cout << "Pracownik: " << pracownik.imie << " " << pracownik.nazwisko << endl;
+        cout << "Wynagrodzenie przed podwyzka: " << pracownik.wynagrodzenie << "zl" << endl;
+
+        podwyzka(&pracownik, 30.0);
+
+        cout << "Wynagrodzenie po podwyzce: " << pracownik.wynagrodzenie << " zl" << endl;
+
+        return 0;
+        */
+
+    //zad.10.
+        
 
 }
 
